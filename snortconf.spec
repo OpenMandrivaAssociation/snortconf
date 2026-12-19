@@ -26,7 +26,7 @@ functional in most respects.
 %prep
 
 %setup -q
-%patch0 -p1 -b .config
+%patch 0 -p1 -b .config
 
 %build
 
